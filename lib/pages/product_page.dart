@@ -26,14 +26,10 @@ class _ProductPageState extends State<ProductPage> {
   late Future<List<Product>> futureProducts;
 
   @override
-void initState() {
-  super.initState();
-
-  futureProducts = () async {
-    await Future.delayed(const Duration(seconds: 3));
-    return ApiService().getProducts();
-  }();
-}
+  void initState() {
+    super.initState();
+    futureProducts = ApiService().getProducts();
+  }
 
   @override
   Widget build(BuildContext context) {

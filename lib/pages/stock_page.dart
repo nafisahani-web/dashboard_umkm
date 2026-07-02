@@ -5,6 +5,23 @@ class StockPage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    var listView = ListView(
+
+        padding: const EdgeInsets.all(16),
+
+       children: const [
+
+  StockItem("Backpack", 0.90),
+
+  StockItem("Casual T-Shirt", 0.70),
+
+  StockItem("Men's Jacket", 0.45),
+
+  StockItem("Sport Watch", 0.30),
+
+],
+
+      );
     return Scaffold(
 
       appBar: AppBar(
@@ -13,23 +30,7 @@ class StockPage extends StatelessWidget {
         foregroundColor: Colors.white,
       ),
 
-      body: ListView(
-
-        padding: const EdgeInsets.all(16),
-
-        children: const [
-
-          StockItem("Keripik Pisang",0.90),
-
-          StockItem("Kopi Arabika",0.40),
-
-          StockItem("Tas Anyaman",0.75),
-
-          StockItem("Kaos UMKM",0.25),
-
-        ],
-
-      ),
+      body: listView,
 
     );
   }
